@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UI/UX Case Study — Sample Service App by Muhammad Ahtisham Irfan</title>
+<meta name="description" content="Mobile app UI/UX sample: home, booking, profile and confirmation screens for a fictional home-services app.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="badge">Sample / Demo — UI/UX Case Study</p>
+  <h1>HomeFix App — UI/UX Design Sample</h1>
+  <p>A fictional home-services booking app designed to show clean mobile UI: one clear action per screen, large tap targets, and calm, readable layouts. All names and data are sample content.</p>
+</header>
+
+<main class="screens">
+  <!-- Screen 1: Home -->
+  <figure>
+    <div class="phone" role="img" aria-label="Home screen mockup with greeting, search and service categories">
+      <div class="notch"></div>
+      <p class="hello">Assalam-o-Alaikum 👋<br><strong>What do you need today?</strong></p>
+      <div class="search">🔍 Search services…</div>
+      <div class="grid">
+        <div class="tile">🔧<span>Plumbing</span></div>
+        <div class="tile">⚡<span>Electrical</span></div>
+        <div class="tile">❄️<span>AC Service</span></div>
+        <div class="tile">🧹<span>Cleaning</span></div>
+        <div class="tile">🎨<span>Painting</span></div>
+        <div class="tile">🪚<span>Carpentry</span></div>
+      </div>
+      <div class="banner"><strong>First booking?</strong><br><small>Clear pricing before you confirm — no surprises.</small></div>
+      <nav class="tabbar"><span class="on">🏠 Home</span><span>📅 Bookings</span><span>👤 Profile</span></nav>
+    </div>
+    <figcaption><strong>1 · Home</strong> — Greeting, search, and six large category tiles. One job per screen: pick a service.</figcaption>
+  </figure>
+
+  <!-- Screen 2: Booking -->
+  <figure>
+    <div class="phone" role="img" aria-label="Booking screen mockup with date, time slots and confirm button">
+      <div class="notch"></div>
+      <p class="screenTitle">← Book Plumbing</p>
+      <label class="field">Date<span class="input">📅 Tomorrow</span></label>
+      <p class="label">Pick a time</p>
+      <div class="slots">
+        <span>9:00 AM</span><span class="sel">11:00 AM</span><span>1:00 PM</span>
+        <span>3:00 PM</span><span>5:00 PM</span><span>7:00 PM</span>
+      </div>
+      <label class="field">Address<span class="input">📍 Sample Street, Okara</span></label>
+      <label class="field">Note (optional)<span class="input muted">e.g. Kitchen tap leaking</span></label>
+      <div class="priceRow"><span>Visit fee</span><strong>Shown before confirm</strong></div>
+      <button class="cta" type="button">Confirm Booking</button>
+    </div>
+    <figcaption><strong>2 · Booking</strong> — Date, time slots with a clear selected state, and price shown before confirming.</figcaption>
+  </figure>
+
+  <!-- Screen 3: Profile -->
+  <figure>
+    <div class="phone" role="img" aria-label="Profile screen mockup with avatar placeholder and menu list">
+      <div class="notch"></div>
+      <div class="avatar" aria-hidden="true">S</div>
+      <p class="profileName">Sample User<br><small>Okara, Pakistan</small></p>
+      <ul class="menu">
+        <li>📅 My Bookings <span>›</span></li>
+        <li>📍 Saved Addresses <span>›</span></li>
+        <li>🔔 Notifications <span>›</span></li>
+        <li>💬 Support on WhatsApp <span>›</span></li>
+        <li>⚙️ Settings <span>›</span></li>
+      </ul>
+      <nav class="tabbar"><span>🏠 Home</span><span>📅 Bookings</span><span class="on">👤 Profile</span></nav>
+    </div>
+    <figcaption><strong>3 · Profile</strong> — Simple list menu, generous row height, support one tap away.</figcaption>
+  </figure>
+
+  <!-- Screen 4: Confirmation -->
+  <figure>
+    <div class="phone" role="img" aria-label="Confirmation screen mockup with success check and booking summary">
+      <div class="notch"></div>
+      <div class="check" aria-hidden="true">✓</div>
+      <p class="profileName">Booking Confirmed!<br><small>Sample booking — demo only</small></p>
+      <div class="summary">
+        <p><span>Service</span><strong>Plumbing</strong></p>
+        <p><span>When</span><strong>Tomorrow, 11:00 AM</strong></p>
+        <p><span>Where</span><strong>Sample Street, Okara</strong></p>
+      </div>
+      <button class="cta" type="button">View My Bookings</button>
+      <button class="ghost" type="button">Back to Home</button>
+    </div>
+    <figcaption><strong>4 · Confirmation</strong> — Clear success state, booking summary, and one primary next step.</figcaption>
+  </figure>
+</main>
+
+<section class="decisions">
+  <h2>Design Decisions</h2>
+  <ul>
+    <li><strong>Colour:</strong> Deep navy + sky blue for trust; green only for success/confirmation.</li>
+    <li><strong>Typography:</strong> System sans-serif, large headings, 16px+ body text for readability.</li>
+    <li><strong>Spacing:</strong> Consistent 16px rhythm, cards with soft radius, breathing room around actions.</li>
+    <li><strong>Accessibility:</strong> Tap targets ≥ 44px, strong contrast, selected states shown with colour <em>and</em> weight, labels on every field.</li>
+    <li><strong>Trust:</strong> Price and summary always shown before the user commits.</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Sample project by <strong>Muhammad Ahtisham Irfan</strong> — Front-End Developer &amp; Virtual Assistant.</p>
+  <p><a href="https://www.linkedin.com/in/muhammad-ahtisham-irfan/">LinkedIn</a> · <a href="https://www.fiverr.com/ahtisham_irfan">Fiverr</a> · <a href="https://wa.me/923079783046">WhatsApp</a> · <a href="mailto:ahtishamsoftwaredeveloper@gmail.com">Email</a></p>
+</footer>
+</body>
+</html>

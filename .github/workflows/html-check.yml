@@ -1,0 +1,21 @@
+name: HTML Check
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check index.html exists and parses
+        run: |
+          python -c "from html.parser import HTMLParser; HTMLParser().feed(open('index.html',encoding='utf-8').read()); print('index.html OK')"
+      - name: JavaScript syntax check
+        if: hashFiles('script.js') != ''
+        run: node --check script.js

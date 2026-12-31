@@ -3,107 +3,146 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>UI/UX Case Study — Sample Service App by Muhammad Ahtisham Irfan</title>
-<meta name="description" content="Mobile app UI/UX sample: home, booking, profile and confirmation screens for a fictional home-services app.">
+<title>HomeFix — UI/UX Case Study · Muhammad Ahtisham Irfan</title>
+<meta name="description" content="A sample mobile UI/UX case study: home, booking, profile and confirmation screens for a fictional home-services app.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="wordmark" href="#top">HomeFix <span>— a UI/UX case study</span></a>
+    <div class="nav-links">
+      <a class="hide-m" href="#screens">Screens</a>
+      <a class="hide-m" href="#decisions">Decisions</a>
+      <a class="cta" href="https://wa.me/923079783046?text=Hi%20Ahtisham%2C%20I%20saw%20your%20HomeFix%20UI%2FUX%20case%20study" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap" id="top">
+
 <header class="hero">
-  <p class="badge">Sample / Demo — UI/UX Case Study</p>
-  <h1>HomeFix App — UI/UX Design Sample</h1>
-  <p>A fictional home-services booking app designed to show clean mobile UI: one clear action per screen, large tap targets, and calm, readable layouts. All names and data are sample content.</p>
+  <p class="kicker">Sample project · Mobile UI/UX</p>
+  <h1>Booking a plumber should feel <em>as calm as this.</em></h1>
+  <p class="lede">HomeFix is a fictional home-services app, designed screen by screen to show one habit: every screen asks for exactly one decision, and the price is always visible before the customer commits.</p>
+  <p class="honest">A design sample — all names, prices and bookings are fictional. Four screens: home, booking, profile, confirmation.</p>
 </header>
 
-<main class="screens">
-  <!-- Screen 1: Home -->
-  <figure>
-    <div class="phone" role="img" aria-label="Home screen mockup with greeting, search and service categories">
-      <div class="notch"></div>
-      <p class="hello">Assalam-o-Alaikum 👋<br><strong>What do you need today?</strong></p>
-      <div class="search">🔍 Search services…</div>
-      <div class="grid">
-        <div class="tile">🔧<span>Plumbing</span></div>
-        <div class="tile">⚡<span>Electrical</span></div>
-        <div class="tile">❄️<span>AC Service</span></div>
-        <div class="tile">🧹<span>Cleaning</span></div>
-        <div class="tile">🎨<span>Painting</span></div>
-        <div class="tile">🪚<span>Carpentry</span></div>
+<section id="screens" aria-labelledby="screens-title">
+  <div class="sec-head">
+    <span class="sec-no">01</span><h2 id="screens-title">The screens</h2>
+    <p class="sec-note">Four, in order</p>
+  </div>
+
+  <div class="screens">
+
+    <figure class="screen-block">
+      <div class="phone" role="img" aria-label="Home screen mockup with greeting, search and service categories">
+        <p class="phone-kicker">HomeFix</p>
+        <p class="hello">Assalam-o-Alaikum.<br><strong>What do you need today?</strong></p>
+        <div class="search">Search services</div>
+        <ul class="service-rows">
+          <li><span>Plumbing</span><span class="row-arrow">&rarr;</span></li>
+          <li><span>Electrical</span><span class="row-arrow">&rarr;</span></li>
+          <li><span>AC service</span><span class="row-arrow">&rarr;</span></li>
+          <li><span>Cleaning</span><span class="row-arrow">&rarr;</span></li>
+          <li><span>Painting</span><span class="row-arrow">&rarr;</span></li>
+          <li><span>Carpentry</span><span class="row-arrow">&rarr;</span></li>
+        </ul>
+        <p class="phone-note">First booking? Clear pricing before you confirm — no surprises.</p>
+        <nav class="tabbar"><span class="on">Home</span><span>Bookings</span><span>Profile</span></nav>
       </div>
-      <div class="banner"><strong>First booking?</strong><br><small>Clear pricing before you confirm — no surprises.</small></div>
-      <nav class="tabbar"><span class="on">🏠 Home</span><span>📅 Bookings</span><span>👤 Profile</span></nav>
-    </div>
-    <figcaption><strong>1 · Home</strong> — Greeting, search, and six large category tiles. One job per screen: pick a service.</figcaption>
-  </figure>
+      <figcaption><span class="fig-no">i.</span><p><strong>Home.</strong> A greeting, a search field, and six services as plain rows. One job on this screen: pick a service.</p></figcaption>
+    </figure>
 
-  <!-- Screen 2: Booking -->
-  <figure>
-    <div class="phone" role="img" aria-label="Booking screen mockup with date, time slots and confirm button">
-      <div class="notch"></div>
-      <p class="screenTitle">← Book Plumbing</p>
-      <label class="field">Date<span class="input">📅 Tomorrow</span></label>
-      <p class="label">Pick a time</p>
-      <div class="slots">
-        <span>9:00 AM</span><span class="sel">11:00 AM</span><span>1:00 PM</span>
-        <span>3:00 PM</span><span>5:00 PM</span><span>7:00 PM</span>
+    <figure class="screen-block">
+      <div class="phone" role="img" aria-label="Booking screen mockup with date, time slots and confirm button">
+        <p class="phone-kicker">&larr; Book plumbing</p>
+        <p class="phone-label">Date</p>
+        <p class="phone-value">Tomorrow</p>
+        <p class="phone-label">Pick a time</p>
+        <div class="slots">
+          <span>9:00 AM</span><span class="sel">11:00 AM</span><span>1:00 PM</span>
+          <span>3:00 PM</span><span>5:00 PM</span><span>7:00 PM</span>
+        </div>
+        <p class="phone-label">Address</p>
+        <p class="phone-value">Sample Street, Okara</p>
+        <p class="phone-label">Note <span class="optional">(optional)</span></p>
+        <p class="phone-value muted">e.g. Kitchen tap leaking</p>
+        <div class="price-row"><span>Visit fee</span><strong>Shown before confirm</strong></div>
+        <button class="phone-cta" type="button">Confirm booking</button>
       </div>
-      <label class="field">Address<span class="input">📍 Sample Street, Okara</span></label>
-      <label class="field">Note (optional)<span class="input muted">e.g. Kitchen tap leaking</span></label>
-      <div class="priceRow"><span>Visit fee</span><strong>Shown before confirm</strong></div>
-      <button class="cta" type="button">Confirm Booking</button>
-    </div>
-    <figcaption><strong>2 · Booking</strong> — Date, time slots with a clear selected state, and price shown before confirming.</figcaption>
-  </figure>
+      <figcaption><span class="fig-no">ii.</span><p><strong>Booking.</strong> Date, time slots with an unmistakable selected state, and the fee stated before the button — never after.</p></figcaption>
+    </figure>
 
-  <!-- Screen 3: Profile -->
-  <figure>
-    <div class="phone" role="img" aria-label="Profile screen mockup with avatar placeholder and menu list">
-      <div class="notch"></div>
-      <div class="avatar" aria-hidden="true">S</div>
-      <p class="profileName">Sample User<br><small>Okara, Pakistan</small></p>
-      <ul class="menu">
-        <li>📅 My Bookings <span>›</span></li>
-        <li>📍 Saved Addresses <span>›</span></li>
-        <li>🔔 Notifications <span>›</span></li>
-        <li>💬 Support on WhatsApp <span>›</span></li>
-        <li>⚙️ Settings <span>›</span></li>
-      </ul>
-      <nav class="tabbar"><span>🏠 Home</span><span>📅 Bookings</span><span class="on">👤 Profile</span></nav>
-    </div>
-    <figcaption><strong>3 · Profile</strong> — Simple list menu, generous row height, support one tap away.</figcaption>
-  </figure>
-
-  <!-- Screen 4: Confirmation -->
-  <figure>
-    <div class="phone" role="img" aria-label="Confirmation screen mockup with success check and booking summary">
-      <div class="notch"></div>
-      <div class="check" aria-hidden="true">✓</div>
-      <p class="profileName">Booking Confirmed!<br><small>Sample booking — demo only</small></p>
-      <div class="summary">
-        <p><span>Service</span><strong>Plumbing</strong></p>
-        <p><span>When</span><strong>Tomorrow, 11:00 AM</strong></p>
-        <p><span>Where</span><strong>Sample Street, Okara</strong></p>
+    <figure class="screen-block">
+      <div class="phone" role="img" aria-label="Profile screen mockup with sample user and menu list">
+        <p class="phone-kicker">Profile</p>
+        <p class="profile-name">Sample User</p>
+        <p class="profile-place">Okara, Pakistan</p>
+        <ul class="menu-rows">
+          <li><span>My bookings</span><span class="row-arrow">&rarr;</span></li>
+          <li><span>Saved addresses</span><span class="row-arrow">&rarr;</span></li>
+          <li><span>Notifications</span><span class="row-arrow">&rarr;</span></li>
+          <li><span>Support on WhatsApp</span><span class="row-arrow">&rarr;</span></li>
+          <li><span>Settings</span><span class="row-arrow">&rarr;</span></li>
+        </ul>
+        <nav class="tabbar"><span>Home</span><span>Bookings</span><span class="on">Profile</span></nav>
       </div>
-      <button class="cta" type="button">View My Bookings</button>
-      <button class="ghost" type="button">Back to Home</button>
-    </div>
-    <figcaption><strong>4 · Confirmation</strong> — Clear success state, booking summary, and one primary next step.</figcaption>
-  </figure>
-</main>
+      <figcaption><span class="fig-no">iii.</span><p><strong>Profile.</strong> A short list with generous row height. Support sits one tap away, where anxious customers look for it.</p></figcaption>
+    </figure>
 
-<section class="decisions">
-  <h2>Design Decisions</h2>
-  <ul>
-    <li><strong>Colour:</strong> Deep navy + sky blue for trust; green only for success/confirmation.</li>
-    <li><strong>Typography:</strong> System sans-serif, large headings, 16px+ body text for readability.</li>
-    <li><strong>Spacing:</strong> Consistent 16px rhythm, cards with soft radius, breathing room around actions.</li>
-    <li><strong>Accessibility:</strong> Tap targets ≥ 44px, strong contrast, selected states shown with colour <em>and</em> weight, labels on every field.</li>
-    <li><strong>Trust:</strong> Price and summary always shown before the user commits.</li>
-  </ul>
+    <figure class="screen-block">
+      <div class="phone" role="img" aria-label="Confirmation screen mockup with success mark and booking summary">
+        <p class="phone-kicker">Confirmation</p>
+        <p class="check" aria-hidden="true">&#10003;</p>
+        <p class="profile-name">Booking confirmed.</p>
+        <p class="profile-place">Sample booking — demo only</p>
+        <div class="summary-rows">
+          <p><span>Service</span><strong>Plumbing</strong></p>
+          <p><span>When</span><strong>Tomorrow, 11:00 AM</strong></p>
+          <p><span>Where</span><strong>Sample Street, Okara</strong></p>
+        </div>
+        <button class="phone-cta" type="button">View my bookings</button>
+        <button class="phone-ghost" type="button">Back to home</button>
+      </div>
+      <figcaption><span class="fig-no">iv.</span><p><strong>Confirmation.</strong> A clear success state, the booking restated in three lines, and one primary next step.</p></figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<section id="decisions" aria-labelledby="decisions-title">
+  <div class="sec-head">
+    <span class="sec-no">02</span><h2 id="decisions-title">Design decisions</h2>
+  </div>
+  <ol class="steps-list">
+    <li><p><strong>Colour, used sparingly.</strong> Off-white, near-black, and one deep green reserved for the selected state and the confirmation — so green always means &ldquo;done&rdquo;.</p></li>
+    <li><p><strong>Typography that reads.</strong> A serif for headings, system sans for the interface, nothing below a comfortable reading size.</p></li>
+    <li><p><strong>One decision per screen.</strong> Pick a service, pick a time, confirm. Nothing competes with the main action.</p></li>
+    <li><p><strong>Trust before commitment.</strong> Price and summary appear before the customer confirms, in plain words.</p></li>
+    <li><p><strong>Accessibility as a habit.</strong> Large tap targets, strong contrast, and selected states shown with weight as well as colour.</p></li>
+  </ol>
+</section>
+
+<section class="about" aria-labelledby="about-title">
+  <div class="sec-head">
+    <span class="sec-no">03</span><h2 id="about-title">Who made this</h2>
+  </div>
+  <p>I am Muhammad Ahtisham Irfan, a front-end developer and virtual assistant in Okara, Pakistan, with NAVTTC training in graphic design and UI/UX. I design interfaces the way I build websites: calm, aligned, and honest about what happens next.</p>
+  <div class="contact-lines">
+    <a href="https://wa.me/923079783046" target="_blank" rel="noopener"><span>WhatsApp</span><span>+92 307 9783046</span></a>
+    <a href="https://www.linkedin.com/in/ahtisham-irfan/" target="_blank" rel="noopener"><span>LinkedIn</span><span>in/ahtisham-irfan</span></a>
+    <a href="mailto:ahtishamsoftwaredeveloper@gmail.com"><span>Email</span><span>ahtishamsoftwaredeveloper@gmail.com</span></a>
+  </div>
 </section>
 
 <footer>
-  <p>Sample project by <strong>Muhammad Ahtisham Irfan</strong> — Front-End Developer &amp; Virtual Assistant.</p>
-  <p><a href="https://www.linkedin.com/in/muhammad-ahtisham-irfan/">LinkedIn</a> · <a href="https://www.fiverr.com/ahtisham_irfan">Fiverr</a> · <a href="https://wa.me/923079783046">WhatsApp</a> · <a href="mailto:ahtishamsoftwaredeveloper@gmail.com">Email</a></p>
+  <span>HomeFix — a sample UI/UX case study by Muhammad Ahtisham Irfan.</span>
+  <span>Okara, Pakistan · Remote, worldwide</span>
 </footer>
+
+</div>
 </body>
 </html>
